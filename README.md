@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @Reatlegile Confidence 
-- 👀 I’m interested in learning how to code
-- 🌱 I’m currently learning software development 
+- 👋 Hi, I’m Reatlegile Confidence 
+- 👀 I’m interested in Software Development 
+- 🌱 I’m currently Working for AdaptIT as an Intern
 - 💞️ I’m looking to collaborate on anything regarding Coding
-- 📫 How to reach me, 060 481 9124 
+- 📫 How to reach me: 060 481 9124 
 
 <!---
 Reatlegile03/Reatlegile03 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
