@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Reatlegile Confidence 
 - 👀 I’m interested in Software Development 
-- 🌱 I’m currently Working for AdaptIT as an Intern
+- 🌱 I’m currently Working for Casia as an Intern
 - 💞️ I’m looking to collaborate on anything regarding Coding
 - 📫 How to reach me: 060 481 9124 
 
